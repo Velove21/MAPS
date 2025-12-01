@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:background="@drawable/background2"
+    android:gravity="center_horizontal"
+    tools:context=".MainActivity">
+
+    <!--- Membuka Website -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Buka Website"
+        android:textStyle="bold"/>
+
+    <EditText
+        android:id="@+id/edt_website"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="contoh: https://google.com"
+        android:inputType="textUri"
+        android:minHeight="48dp"
+        android:text="https://developer.android.com"/>
+
+    <Button
+        android:id="@+id/btn_open_website"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Buka Website"
+        android:layout_marginBottom="24dp"/>
+
+
+    <!--- Membuka Peta -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Buka Peta"
+        android:textStyle="bold"/>
+
+    <EditText
+        android:id="@+id/edt_location"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="contoh: Monas"
+        android:minHeight="48dp"
+        android:text="Menara Eiffel, Paris"/>
+
+    <Button
+        android:id="@+id/btn_open_location"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Cari Lokasi"
+        android:layout_marginBottom="24dp"/>
+
+    <!--- Berbagi Teks -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Bagikan Teks"
+        android:textStyle="bold"/>
+
+    <Button
+        android:id="@+id/btn_open_location1"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Cari Lokasi"
+        android:layout_marginBottom="24dp"/>
+
+    <!--- Berbagi Teks -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Bagikan Teks"
+        android:textStyle="bold"/>
+
+    <EditText
+        android:id="@+id/edt_share_text"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Tulis sesuatu untuk dibagikan"
+        android:minHeight="48dp"
+        android:text="Belajar Implicit Intent di Android itu seru!"/>
+
+    <Button
+        android:id="@+id/btn_share_text"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Bagikan Teks"/>
+
+</LinearLayout>
